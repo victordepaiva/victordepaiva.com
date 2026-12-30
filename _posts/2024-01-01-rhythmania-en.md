@@ -10,6 +10,7 @@ published_year: '2024'
 work_start_year: '2024'
 work_end_year:
 games_capsule_image: /assets/images/games/rhythmania-library-capsule.png
+banner_image: /assets/images/posts/rhythmania-images/rhythmania-banner-en.png
 date: '2024-01-01 12:00:00 -0300'
 status: in development
 genre: 'one-button rhythm game'
