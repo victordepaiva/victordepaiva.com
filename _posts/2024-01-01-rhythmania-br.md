@@ -18,8 +18,15 @@ store_embeds:
   - '<iframe src="https://store.steampowered.com/widget/2322070/" frameborder="0" width="646" height="190"></iframe>'
 trailer_url: 'https://www.youtube.com/embed/FJJeQDGXPyc?si=3sJQZtkbCF5zoHhh'
 screenshots:
-  - /assets/images/posts/rhythmania-images/rhythmania-footage.webm
-  - /assets/images/posts/rhythmania-images/rhythmania-footage2.webm
+  - webm: /assets/images/posts/rhythmania-images/rhythmania-footage-1.webm
+    mp4: /assets/images/posts/rhythmania-images/rhythmania-footage-1.mp4
+    poster: /assets/images/posts/rhythmania-images/rhythmania-footage-1-poster.webp
+  - webm: /assets/images/posts/rhythmania-images/rhythmania-footage-2.webm
+    mp4: /assets/images/posts/rhythmania-images/rhythmania-footage-2.mp4
+    poster: /assets/images/posts/rhythmania-images/rhythmania-footage-2-poster.webp
+  - webm: /assets/images/posts/rhythmania-images/rhythmania-footage-3.webm
+    mp4: /assets/images/posts/rhythmania-images/rhythmania-footage-3.mp4
+    poster: /assets/images/posts/rhythmania-images/rhythmania-footage-3-poster.webp
   - /assets/images/posts/rhythmania-images/rhythmania-screenshot-1.jpg
   - /assets/images/posts/rhythmania-images/rhythmania-screenshot-2.jpg
   - /assets/images/posts/rhythmania-images/rhythmania-screenshot-3.jpg
@@ -46,6 +53,44 @@ overview: |-
   *RhythMania* está atualmente em desenvolvimento.
 
   A demo incorporada é disponibilizada pelo spawnd, plataforma na qual trabalho como product owner.
+about_project: |-
+  <h4>um rhythm heaven brasileiro</h4>
+
+  A ideia do RitMania surgiu lá por 2020, 2021, quando a gente desenvolveu o conceito de um protótipo para um edital de Niterói, no estado do Rio de Janeiro. A proposta era fazer um <i>Rhythm Heaven</i> brasileiro, inspirado na série da Nintendo, mas com uma fatia de situações cotidianas do nosso imaginário popular, embaladas por gêneros musicais e ritmos do Brasil. Naquela altura as ideias ainda não eram muito desenvolvidas, mas já tínhamos o conceito e alguns <i>mockups</i>, com minigames como uma batalha de pipas, uma banquinha de açaí e um de tocar tambor.
+
+  Um dos motivos para querer fazer esse jogo era que, na época, não existia nada parecido com <i>Rhythm Heaven</i> para computador. Isso foi antes do primeiro anúncio do [<i>Bits & Bops</i>](https://store.steampowered.com/app/1929290/), e também não tinha o [<i>Melatonin</i>](https://store.steampowered.com/app/1585220/Melatonin/), que em certos aspectos é parecido. Já fazia um tempo desde o último jogo da série, também. De lá para cá muita coisa mudou, claro: esses jogos saíram (inclusive conversamos com os criadores deles, não nos vemos como rivais e achamos que há espaço para todos) e até um <i>Rhythm Heaven</i> novo foi lançado. Mas foi nesse cenário que o projeto nasceu.
+
+  O [Gabriel Raposo](https://raposodev.itch.io), um dos criadores do jogo, gosta muito de jogos de ritmo, assim como eu, e fomos principalmente nós dois que capitaneamos a ideia.
+
+  <h4>do edital de niterói ao protótipo da riofilme</h4>
+
+  Acabamos não sendo selecionados nesse primeiro edital, mas seguimos tentando e fomos aprovados no da RioFilme para fazer um protótipo. Recebemos R$ 65 mil e entregamos as primeiras fases, que mais tarde viraram uma demo.
+
+  <h4>um teaser que viralizou (sem querer)</h4>
+
+  Foi daí que saiu, no fim de 2024, o nosso primeiro [<i>teaser</i>](https://www.youtube.com/watch?v=FJJeQDGXPyc): 40 segundos que passaram de um milhão de visualizações somando Instagram, TikTok e YouTube. E nada disso foi planejado. Foi tão mal planejado que a gente nem tinha a página da Steam no ar. Não achávamos que fosse alcançar muita coisa; era mais uma prestação de contas para a nossa comunidade, que já tinha visto uns pedacinhos do jogo aqui e ali.
+
+  Deu tão certo que corremos para publicar a página, e provavelmente perdemos algumas <i>wishlists</i> nesse meio-tempo. Mesmo assim, batemos 7 mil em 20 dias, tudo de forma orgânica, sem tráfego pago. Vários criadores de conteúdo grandes começaram a seguir a gente, mandaram mensagem e pediram para jogar. Nos meses seguintes, mandamos versões privadas da demo para alguns deles. Teve o <i>gameplay</i> do [Saiko](https://www.youtube.com/watch?v=jHjNLTlYZps), que ficou muito bom, o [Felps](https://www.youtube.com/watch?v=NrpQuEqocco) jogando e criadores americanos como o [DaftHusky](https://www.youtube.com/watch?v=dFkTbdVWG9E), o que deu ao jogo uma projeção bem bacana.
+
+  <h4>um sarapatel de animação e música</h4>
+
+  Um dos pilares de <i>design</i> do projeto é a parceria com artistas independentes. Queríamos que cada minigame tivesse um estilo artístico diferente, para combinar com a variedade, o caos e a diversidade colorida do Brasil. Era importante para a gente que não fosse tudo igual.
+
+  Claro que isso deixa o processo mais trabalhoso. A gente passa um tempo a mais procurando artistas, avaliando portfólios, conversando e fazendo testes de animação, e tudo é feito à mão. Construímos as fases junto com eles, com muito carinho: passamos um <i>briefing</i> inicial bem aberto, para que cada um traga as próprias ideias e o próprio estilo. Muita coisa muda no caminho, e a gente gosta disso. Achamos que o artista tem que contribuir de um jeito visceral, basilar, para cada minigame, em vez de só executar o que a gente decidiu.
+
+  Entre os colaboradores estão [Silva João](https://www.instagram.com/silvazuao/), [Flambo Studio](https://www.instagram.com/flambo.animation/), [Mat Graz](https://www.instagram.com/mateusgrazina/), [Julio da Gaita](https://www.instagram.com/julio.da_gaita/) e [Pedro Miranda](https://www.instagram.com/pedromirfilho/), além de outros com fases ainda em desenvolvimento. O resultado é um sarapatel delicioso de animação e música, e trabalhar com músicos e artistas tão diferentes é uma das partes mais legais do projeto.
+
+  <h4>o jogo completo</h4>
+
+  No fim de 2026, fomos aprovados em outro edital da RioFilme, dessa vez com R$ 250 mil para desenvolver o jogo completo. A ideia é entregar entre 25 e 30 minigames na versão base, além de alguns <i>supermixes</i>, os nossos pot-pourris: fases maiores e mais compridas, parecidas com as que existem no <i>Rhythm Heaven</i>. Também queremos lançar um editor de fases junto com essa primeira versão, para a comunidade criar e compartilhar os próprios minigames.
+
+  <h4>música é universal, mas idioma importa</h4>
+
+  Outra coisa em que investimos bastante é a localização. Ajuda, claro, que o jogo tenha relativamente pouco texto. Existe aquele papo de que a música é o idioma universal, mas a gente acredita que a linguagem também é muito potente. Por isso tomamos uma decisão filosófica de <i>design</i>: localizar e adaptar o jogo para o máximo de idiomas possível, inclusive os que fogem do padrão de sempre. Hoje a página da Steam lista mais de 40, entre eles quíchua, iorubá e amárico. Queremos alcançar idiomas com menos falantes, ou com menos presença digital, incluindo línguas indígenas, regionais e dialetos da América Latina, da África e da Ásia.
+
+  E fazemos questão de dar reconhecimento aos profissionais de localização. Não queremos só contratar uma agência e pronto, e sim dar nome, voz e personalidade a quem faz esse trabalho, que também é parte integral do desenvolvimento.
+
+  O RitMania continua em desenvolvimento. Você pode acompanhar na [Steam](https://store.steampowered.com/app/2322070/RitMania/) e no [spawnd.gg](https://www.spawnd.gg/-/games/rhythmania?utm_source=victordepaiva.com), e quem puder está convidado a jogar e testar a demo.
 technical_work: >-
   Trabalho no projeto como produtor executivo, designer narrativo e coordenador
   de localização, além de contribuir com marketing, game design e UX.
