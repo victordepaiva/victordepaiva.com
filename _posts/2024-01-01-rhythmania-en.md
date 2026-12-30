@@ -21,9 +21,6 @@ my_roles:
   - marketing
   - game design
   - ux
-store_links:
-  - label: Steam
-    url: https://store.steampowered.com/app/2322070/RhythMania/
 store_embeds:
   - '<iframe src="https://store.steampowered.com/widget/2322070/" frameborder="0" width="646" height="190"></iframe>'
 trailer_url: 'https://www.youtube.com/embed/cOjvLEuSWg4?si=X_hh37MvjFNFLZ7A'

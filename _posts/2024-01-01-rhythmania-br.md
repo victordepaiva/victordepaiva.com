@@ -11,9 +11,6 @@ work_end_year:
 games_capsule_image: /assets/images/games/rhythmania-library-capsule.png
 date: '2024-01-01 12:00:00 -0300'
 platform: pc
-store_links:
-  - label: Steam
-    url: https://store.steampowered.com/app/2322070/RhythMania/
 store_embeds:
   - '<iframe src="https://store.steampowered.com/widget/2322070/" frameborder="0" width="646" height="190"></iframe>'
 trailer_url: 'https://www.youtube.com/embed/FJJeQDGXPyc?si=3sJQZtkbCF5zoHhh'
